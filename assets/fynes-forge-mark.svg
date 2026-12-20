@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 86 86" role="img" aria-labelledby="title desc">
+  <title id="title">Fynes Forge mark</title>
+  <desc id="desc">Geometric F mark in lavender, gold, pink and cyan on a charcoal blue field.</desc>
+  <rect x="8" y="8" width="70" height="70" rx="4" fill="#2A343F"/>
+  <rect x="18" y="18" width="9" height="50" fill="#B7C3F3"/>
+  <rect x="18" y="18" width="50" height="9" fill="#B7C3F3"/>
+  <rect x="18" y="38" width="37" height="7" fill="#ECDA90"/>
+  <polygon points="59,18 68,18 68,27" fill="#DD7596"/>
+  <polygon points="59,18 68,27 59,27" fill="#2A343F"/>
+  <rect x="18" y="68" width="50" height="2" fill="#63C5EA" opacity=".55"/>
+  <rect x="66" y="29" width="2" height="39" fill="#9F7EBE" opacity=".45"/>
+  <rect x="8" y="8" width="7" height="2" fill="#ECDA90"/>
+  <rect x="8" y="8" width="2" height="7" fill="#ECDA90"/>
+  <rect x="71" y="76" width="7" height="2" fill="#DD7596"/>
+  <rect x="75" y="72" width="2" height="6" fill="#DD7596"/>
+</svg>
